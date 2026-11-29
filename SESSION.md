@@ -3,6 +3,8 @@
 - Competition: news-image-20261128 — "Sum up 28 November's world news in one image", $100 USDC, program/v1
 - Date built: 2026-11-29 (Asia/Taipei)
 - Builder: make.fun bounty builder subagent (fresh session, built from zero)
+- Repo: https://github.com/jay8824188241-afk/news-image-20261128
+- Commit: 5a41ea3f38f41f5cddd4c6aab7fa37bbd4979494 (verified on remote via git ls-remote)
 
 ## What was built (all new code, no prior submission copied)
 
